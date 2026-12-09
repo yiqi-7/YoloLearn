@@ -1,0 +1,25 @@
+# 权重与导出产物（体积大，运行时自动下载/生成）
+*.pt
+*.pth
+*.onnx
+*.engine
+*.openvino*
+*.mlpackage
+*.tflite
+runs/
+learn_runs/
+advanced_exports/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv-*/
+*.egg-info/
+
+# 编辑器/系统
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db

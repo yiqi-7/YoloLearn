@@ -1,0 +1,9 @@
+# 本仓库所有文档与实验脚本固定使用以下版本，避免官方版本更新导致教程失效
+torch==2.9.1
+torchvision==0.24.1
+ultralytics==8.4.142
+onnx
+onnxruntime
+
+# CPU 版 PyTorch 安装命令（Windows）：
+# pip install torch==2.9.1 torchvision==0.24.1 --index-url https://download.pytorch.org/whl/cpu
